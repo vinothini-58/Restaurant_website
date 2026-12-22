@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title> Pure Veg</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css" rel="stylesheet"/>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body { font-family: 'Poppins', sans-serif; background-color: #f9f9f9; }
+
+    header {
+      background-color: black;
+      padding: 15px 30px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+      margin: 30px;
+    }
+
+    .logo img {
+      width: 50px;
+      border-radius: 50%;
+    }
+
+    .main {
+      background-color: black;
+      color: white;
+    }
+
+    nav ul {
+      list-style: none;
+      display: flex;
+      gap: 20px;
+    }
+
+    nav ul li a {
+      text-decoration: none;
+      color: white;
+      font-weight: 600;
+    }
+
+    section {
+      padding: 40px 20px;
+      max-width: 1000px;
+      margin: auto;
+    }
+
+    h2 {
+      color: #5c4033;
+      margin-bottom: 10px;
+    }
+
+    .section-title {
+      text-align: center;
+      font-size: 28px;
+      margin-bottom: 30px;
+    }
+
+    .two-column {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .text, .image {
+      flex: 1;
+      margin: 10px;
+    }
+
+    .text ul {
+      list-style: none;
+      padding-left: 0;
+    }
+
+    .text ul li::before {
+      content: "🥗 ";
+    }
+
+    img {
+      max-width: 100%;
+      border-radius: 10px;
+    }
+
+    footer {
+      background-color: #222;
+      color: #fff;
+      margin: 30px;
+    }
+
+    .footerlogo img {
+      margin-top: 10px;
+      width: 60px;
+      border-radius: 50%;
+      margin: 30px auto;
+      display: block;
+    }
+
+    .footerlogo {
+      text-align: center;
+    }
+
+    .footerlogo h4 {
+      margin-bottom: 10px;
+      font-size: 18px;
+    }
+
+    .footerlogo a, .two a, .three a {
+      color: white;
+      text-decoration: none;
+      display: block;
+      margin-bottom: 8px;
+    }
+
+    .footerlogo a:hover, .two a:hover {
+      text-decoration: underline;
+    }
+
+    .three i {
+      margin-right: 15px;
+    }
+
+    @media (max-width: 768px) {
+      .two-column {
+        flex-direction: column;
+        text-align: center;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- Header -->
+  <header>
+    <div class="logo">
+      <img src="C:\xampp\htdocs\project\restraurant\image\logo.jpg" alt="Sri Ram Restaurant Logo">
+    </div>
+    <nav class="main">
+      <ul>
+        <li><a href="index1.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="cusine.html">Cuisines</a></li>
+        <li><a href="#">Delivery</a></li>
+        <li><a href="#">Testimonials</a></li>
+        <li><a href="#">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- Our Passion Section -->
+  <section>
+    <div class="section-title">Our Passion, Your Feast</div>
+    <div class="two-column">
+      <div class="text">
+        <h2>Why Choose Us</h2>
+        <ul>
+          <li>Purely vegetarian meals made with love</li>
+          <li>Authentic South and North Indian recipes</li>
+          <li>Delicious dosas, curries, thalis, and snacks</li>
+          <li>Comfortable seating and quick service</li>
+          <li>Friendly staff with a passion for pure food</li>
+        </ul>
+      </div>
+      <div class="image">
+        <img src="C:\xampp\htdocs\project\restraurant\image\fm9.img.jpg"alt="Delicious Veg Thali" />
+      </div>
+    </div>
+  </section>
+
+  <!-- Special Section -->
+  <section>
+    <div class="section-title">What Makes Us Special</div>
+
+    <div class="two-column">
+      <div class="image">
+        <img src="C:\xampp\htdocs\project\restraurant\image\fm10.img.jpg"alt="Traditional Veg Restaurant Interior" />
+      </div>
+      <div class="text">
+        <h2>Traditional Vibes</h2>
+        <p>From warm wooden interiors to aromatic food, everything reflects the essence of Indian vegetarian culture.</p>
+      </div>
+    </div>
+
+    <div class="two-column">
+      <div class="text">
+        <h2>Authentic Flavors</h2>
+        <p>Every dish is crafted with homemade masalas and fresh vegetables — from crispy dosas to creamy paneer curries.</p>
+      </div>
+      <div class="image">
+        <img src=" C:\xampp\htdocs\project\restraurant\image\fm11.img.jpg" alt="Paneer Butter Masala and Roti" />
+      </div>
+    </div>
+
+    <div class="two-column">
+      <div class="image">
+        <img src="C:\xampp\htdocs\project\restraurant\image\fm12.img.jpg" alt="Vegetarian Family Dining" />
+      </div>
+      <div class="text">
+        <h2>Family & Satvik Food</h2>
+        <p>We’re not just a restaurant — we’re a tradition of healthy, spiritual, and soul-satisfying vegetarian food.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <div style="display: flex; justify-content: space-around; flex-wrap: wrap; padding: 30px 20px;">
+      
+      <div class="footerlogo">
+        <img src="C:\xampp\htdocs\project\restraurant\image\logo.jpg" alt="logo">
+        <p>&copy; 2025 Sri Ram Restaurant. All Rights Reserved.</p>
+      </div>
+
+      <div class="two">
+        <h4>Quick Links</h4>
+        <a href="index1.html">HOME</a>
+        <a href="about.html">ABOUT</a>
+        <a href="cusine.html">CUISINES</a>
+        <a href="#">DELIVERY</a>
+        <a href="#">TESTIMONIAL</a>
+        <a href="#">CONTACT</a>
+      </div>
+
+      <div class="three">
+        <h4>Follow Us</h4>
+        <a href="https://www.instagram.com/"><i class="fa fa-instagram"></i></a>
+        <a href="https://www.whatsapp.com/"><i class="fa fa-whatsapp"></i></a>
+        <a href="https://x.com/?lang=en"><i class="fa fa-twitter"></i></a>
+      </div>
+    </div>
+  </footer>
+
+</body>
+</html>

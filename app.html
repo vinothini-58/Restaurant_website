@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Top Grid with Images and Buttons</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <style>
+    body {
+      font-family: 'Segoe UI', sans-serif;
+      background: #f0f2f5;
+      margin: 0;
+      padding: 0;
+    }
+
+    h1 {
+      text-align: center;
+      padding: 40px 20px 10px;
+      color: #333;
+    }
+
+    .grid-container {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 25px;
+      padding: 40px;
+      max-width: 1200px;
+      margin: auto;
+    }
+
+    .card {
+      background-color: #ffffff;
+      border-radius: 15px;
+      overflow: hidden;
+      box-shadow: 0 8px 16px rgba(0,0,0,0.1);
+      transition: transform 0.3s, box-shadow 0.3s;
+      text-align: center;
+    }
+
+    .card:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 12px 24px rgba(0,0,0,0.15);
+    }
+
+    .card img {
+      width: 100%;
+      height: 150px;
+      object-fit: cover;
+    }
+
+    .card-content {
+      padding: 20px;
+    }
+
+    .card-content h3 {
+      margin: 10px 0;
+      color: #333;
+    }
+
+    .card-content p {
+      color: #666;
+      font-size: 14px;
+    }
+
+    .icon {
+      font-size: 30px;
+      margin-bottom: 10px;
+      color: #ff6b6b;
+    }
+
+    .card button {
+      background-color: #ff6b6b;
+      color: white;
+      border: none;
+      padding: 10px 20px;
+      border-radius: 8px;
+      cursor: pointer;
+      margin-top: 15px;
+      transition: background-color 0.3s;
+    }
+
+    .card button:hover {
+      background-color: #e74c3c;
+    }
+
+    @media (max-width: 600px) {
+      h1 {
+        font-size: 22px;
+      }
+      .card-content p {
+        font-size: 13px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <h1>Top Grid with Image, Icons & Buttons</h1>
+
+  <div class="grid-container">
+
+    <div class="card">
+      <img src="https://source.unsplash.com/400x150/?webdesign" alt="Web Design">
+      <div class="card-content">
+        <i class="fas fa-laptop-code icon"></i>
+        <h3>Web Design</h3>
+        <p>Create responsive, modern websites using HTML, CSS, JavaScript.</p>
+        <button>Learn More</button>
+      </div>
+    </div>
+
+    <div class="card">
+      <img src="https://source.unsplash.com/400x150/?app,development" alt="App Dev">
+      <div class="card-content">
+        <i class="fas fa-mobile-alt icon"></i>
+        <h3>App Development</h3>
+        <p>Build mobile apps using Flutter, React Native, or native tools.</p>
+        <button>Explore</button>
+      </div>
+    </div>
+
+    <div class="card">
+      <img src="https://source.unsplash.com/400x150/?marketing,digital" alt="Marketing">
+      <div class="card-content">
+        <i class="fas fa-bullhorn icon"></i>
+        <h3>Digital Marketing</h3>
+        <p>Boost your brand using SEO, ads, social media, and content marketing.</p>
+        <button>Join Now</button>
+      </div>
+    </div>
+
+    <div class="card">
+      <img src="https://source.unsplash.com/400x150/?graphic,design" alt="Graphic Design">
+      <div class="card-content">
+        <i class="fas fa-palette icon"></i>
+        <h3>Graphic Design</h3>
+        <p>Design logos, posters, banners, and creatives using Canva or Photoshop.</p>
+        <button>Start</button>
+      </div>
+    </div>
+
+    <div class="card">
+      <img src="https://source.unsplash.com/400x150/?cybersecurity" alt="Cyber Security">
+      <div class="card-content">
+        <i class="fas fa-shield-alt icon"></i>
+        <h3>Cyber Security</h3>
+        <p>Protect digital assets and learn about ethical hacking & network security.</p>
+        <button>Secure It</button>
+      </div>
+    </div>
+
+    <div class="card">
+      <img src="https://source.unsplash.com/400x150/?data,science" alt="Data Science">
+      <div class="card-content">
+        <i class="fas fa-chart-line icon"></i>
+        <h3>Data Science</h3>
+        <p>Analyze, visualize data & build AI models using Python and ML tools.</p>
+        <button>Start Learning</button>
+      </div>
+    </div>
+
+  </div>
+
+</body>
